@@ -15,3 +15,4 @@ Some functions that will possibly be used in the making of this game are:
 • A keyreleased function (this will ensure the player won't do anything once the left and right arrow keys are released) 
 • A startpos function (this will give the player a position where they will be every time they are hit/ a new game is made)
 • A colorRect function (this will give the canvas a better look)
+• A function to stop the player from moving when touching edge 
