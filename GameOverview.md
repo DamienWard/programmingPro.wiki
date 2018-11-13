@@ -7,8 +7,8 @@ A dodging game. There will be stuff falling from the screen then bouncing off th
 Some functions that will possibly be used in the making of this game are:
 * A key pressed function (this will move the character left and right)
 * A lose point function (this will make the counter go down when the player/object is hit by the circles)
-* A random objects function (this will spawn circles in random places on the screen)
-* An object AI function (this will allow the circles to move on their own ) 
+* A random objects function (this will spawn circles in random places on the screen) / potential issue 
+* An object AI function (this will allow the circles to move on their own )  / potential issue
 * A game over function (this will give a 'game over' text on the screen once the player has been hit three times)
 * A drawText function (this will be the counter for the three lives you are given)
 * A mainloop function (this will be the main function to run the game as a whole)
